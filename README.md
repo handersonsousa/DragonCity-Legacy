@@ -53,6 +53,8 @@ Visit the [Releases page](https://github.com/handersonsousa/DragonCity-Legacy/re
 
 Read the release notes for supported devices, signing requirements and known issues before installing. An IPA may require compatible signing or installation tools; this repository does not provide certificates or bypass device security.
 
+**Maintainers:** [Create a new release with pre-filled notes](https://github.com/handersonsousa/DragonCity-Legacy/releases/new?title=Dragon%20City%20Legacy%20%E2%80%94%20Version%20X.Y.Z&body=%23%23%20Features%0A-%20%0A%0A%23%23%20Fixes%0A-%20%0A%0A%23%23%20Performance%20Improvements%0A-%20%0A%0A%23%23%20Compatibility%0A-%20Tested%20devices%3A%0A-%20Tested%20iOS%20versions%3A%0A%0A%23%23%20Known%20Issues%0A-%20%0A%0A%23%23%20Download%20%26%20Installation%0ADownload%20the%20IPA%20from%20**Assets**%20below.%0A-%20Signing%20%2F%20installation%20requirements%3A%0A) · [Release template](RELEASE_TEMPLATE.md).
+
 ## Screenshots
 
 Gameplay screenshots will be added here after the corresponding build has been reviewed. See the [screenshots folder](screenshots/).
