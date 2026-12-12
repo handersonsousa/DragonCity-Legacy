@@ -38,12 +38,12 @@ The project is under active development. Feature availability and performance ma
 
 | Device / system | Status |
 | :--- | :--- |
-| iPhone 5s (A7) | Primary development target |
-| iPhone SE (2016) | Additional compatibility target |
+| iPhone 5s (A7) | Tested device |
+| iPhone SE (2016) | Likely compatible; not yet confirmed through testing |
 | iOS 8, 9 and 10 | Target operating systems |
-| ARM64 devices | Architecture target; check individual release notes |
+| ARM64 devices | 64-bit only |
 
-These are development targets, not a guarantee of compatibility with every hardware/OS combination. Each release should list its tested configurations.
+Testing is performed on the iPhone 5s. Compatibility with other devices is not guaranteed. Each release should list its tested configurations.
 
 ## Download (IPA)
 
@@ -51,9 +51,9 @@ These are development targets, not a guarantee of compatibility with every hardw
 
 Visit the [Releases page](https://github.com/handersonsousa/DragonCity-Legacy/releases). Once a build is published, select the appropriate version and download its `.ipa` from **Assets**.
 
-Read the release notes for supported devices, signing requirements and known issues before installing. An IPA may require compatible signing or installation tools; this repository does not provide certificates or bypass device security.
+**Installation requirements:** A jailbroken device with PPsync installed. Read the release notes for supported devices and known issues before installing. This repository does not provide signing certificates.
 
-**Maintainers:** [Create a new release with pre-filled notes](https://github.com/handersonsousa/DragonCity-Legacy/releases/new?title=Dragon%20City%20Legacy%20%E2%80%94%20Version%20X.Y.Z&body=%23%23%20Features%0A-%20%0A%0A%23%23%20Fixes%0A-%20%0A%0A%23%23%20Performance%20Improvements%0A-%20%0A%0A%23%23%20Compatibility%0A-%20Tested%20devices%3A%0A-%20Tested%20iOS%20versions%3A%0A%0A%23%23%20Known%20Issues%0A-%20%0A%0A%23%23%20Download%20%26%20Installation%0ADownload%20the%20IPA%20from%20**Assets**%20below.%0A-%20Signing%20%2F%20installation%20requirements%3A%0A) · [Release template](RELEASE_TEMPLATE.md).
+**Maintainers:** [Create a new release with pre-filled notes](https://github.com/handersonsousa/DragonCity-Legacy/releases/new?title=Dragon%20City%20Legacy%20%E2%80%94%20Version%20X.Y.Z&body=%23%23%20Features%0A-%20%0A%0A%23%23%20Fixes%0A-%20%0A%0A%23%23%20Performance%20Improvements%0A-%20%0A%0A%23%23%20Compatibility%0A-%2064-bit%20(ARM64)%20devices%20only.%0A-%20Tested%20on%20iPhone%205s.%0A-%20iPhone%20SE%20(2016)%20is%20likely%20compatible%2C%20but%20has%20not%20been%20confirmed%20through%20testing.%0A-%20Tested%20iOS%20versions%3A%0A%0A%23%23%20Known%20Issues%0A-%20%0A%0A%23%23%20Download%20%26%20Installation%0ADownload%20the%20IPA%20from%20**Assets**%20below.%0A%0A**Requirements%3A**%20A%20jailbroken%20device%20with%20PPsync%20installed.%0A) · [Release template](RELEASE_TEMPLATE.md).
 
 ## Screenshots
 
